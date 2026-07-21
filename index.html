@@ -18,7 +18,7 @@
         @import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700;800&display=swap');
         body { font-family: 'Inter', system_ui, sans-serif; background-color: #0a0a0a; }
         .logo-font { font-family: 'Anton', sans-serif; letter-spacing: 3px; }
-        .section-header { font-family: 'Anton', sans-serif; letter-spacing: -2px; font-size: 3.75rem; line-height: 0.88; font-weight: 900; }
+        .section-header { font-family: 'Anton', sans-serif; letter-spacing: 2px; font-size: 3.75rem; line-height: 1; font-weight: 900; }
         .nav-link { transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1); }
         .nav-link:hover { color: #ef4444; transform: translateY(-1px); }
         .hero-bg { background: linear-gradient(rgba(0,0,0,0.68), rgba(0,0,0,0.74)), url('images/photo-1.jpg'); background-size: cover; background-position: center; }
@@ -28,7 +28,7 @@
         .merch-card:hover { transform: scale(1.02); }
         .show-row:hover { background-color: #1f2937; }
         .site-logo { height: 72px; width: auto; filter: brightness(0) invert(1); }
-        .hero-logo { filter: brightness(0) invert(1) drop-shadow(0 0 20px rgba(239, 68, 68, 0.4)); }
+        .hero-logo { filter: brightness(0) invert(1); }
 
         /* Subtle CSS noise/grain texture */
         body::before {
@@ -105,11 +105,7 @@
             <div class="mt-2 mb-4">
                 <img src="images/logo.png" alt="SERATØNIN" class="mx-auto h-84 w-auto hero-logo">
             </div>
-            <h1 class="text-4xl md:text-6xl font-black tracking-[-3px] leading-none">RAW.<br>REAL.<br>GET YOUR DOSE.</h1>
-            <div class="flex flex-col sm:flex-row gap-4 justify-center mt-12">
-                <a href="#shows" class="px-12 py-4 bg-white text-black font-black text-sm tracking-[2px] rounded hover:bg-zinc-200 transition">SEE THE SHOWS</a>
-                <a href="#book" class="px-12 py-4 border-2 border-white/80 hover:bg-white/10 font-black text-sm tracking-[2px] rounded transition">BOOK THE BAND</a>
-            </div>
+            <h1 class="text-4xl md:text-6xl font-black tracking-normal leading-tight">RAW.<br>REAL.<br>GET YOUR DOSE.</h1>
         </div>
     </div>
 
@@ -121,10 +117,6 @@
             <div class="metal-divider my-10"></div>
             <p class="text-xl text-zinc-400">The prescription: <span class="font-black text-white">Heavy guitars.</span> <span class="font-black text-white">Guttural vocals.</span> <span class="font-black text-white">Undeniable stage presence.</span></p>
             <p class="mt-6 text-zinc-400">Get your ass to a show and get your dose.</p>
-            <div class="mt-10 p-6 bg-zinc-900 border border-red-900/60 rounded-2xl">
-                <div class="text-red-500 text-xs tracking-[3px] font-black mb-2">NEXT LEVEL</div>
-                <p class="font-semibold text-lg">SERATØNIN is booked to open for nu-metal OGs <span class="text-white">Unloco</span> at Come and Take It Live on <span class="text-white">September 17, 2026</span>.</p>
-            </div>
         </div>
     </section>
 
@@ -194,7 +186,6 @@
                 <a href="mailto:serotonin.live@gmail.com" class="flex items-center justify-center gap-x-3 px-10 py-4 bg-red-700 hover:bg-red-600 transition font-black tracking-wider text-sm rounded-2xl w-full max-w-xs">SEROTONIN.LIVE@GMAIL.COM</a>
                 <a href="https://instagram.com/seratonin.band" target="_blank" class="flex items-center justify-center gap-x-3 px-10 py-4 border-2 border-zinc-700 hover:bg-zinc-800 transition font-black tracking-wider text-sm rounded-2xl w-full max-w-xs">@SERATONIN.BAND</a>
             </div>
-            <div class="mt-8 text-xs text-zinc-500 font-medium">Call/text (not preferred): (225) 281-7035</div>
             <div class="mt-10 pt-8 border-t border-zinc-800 text-xs text-zinc-500"><a href="epk.html" class="hover:text-red-400 transition font-bold tracking-widest">→ DOWNLOAD FULL EPK</a></div>
         </div>
     </section>
