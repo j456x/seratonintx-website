@@ -79,12 +79,6 @@
                     <div class="h-4 w-px bg-zinc-700"></div>
                     <a href="epk.html" class="text-xs font-black tracking-[2px] px-4 py-1.5 border border-zinc-700 hover:bg-zinc-800 rounded transition">EPK</a>
                     <a href="press.html" class="text-xs font-black tracking-[2px] px-4 py-1.5 border border-zinc-700 hover:bg-zinc-800 rounded transition">PRESS</a>
-                    
-                    <!-- Cart Icon -->
-                    <button onclick="showCart()" class="ml-2 relative text-xl hover:text-white">
-                        <i class="fas fa-shopping-cart"></i>
-                        <span id="cart-count" class="absolute -top-1 -right-1 bg-red-600 text-white text-[10px] font-bold px-1.5 rounded-full">0</span>
-                    </button>
                 </div>
 
                 <button id="mobile-menu-btn" class="md:hidden text-zinc-400 hover:text-white p-2"><i class="fas fa-bars text-xl"></i></button>
@@ -199,15 +193,10 @@
                 <div class="aspect-square bg-zinc-950"><img src="images/photo-6.jpg" alt="SERATØNIN black t-shirt with red logo print" width="400" height="400" loading="lazy" class="object-cover w-full h-full"></div>
                 <div class="p-5">
                     <div class="flex justify-between items-baseline mb-3">
-                        <div><div class="font-bold">SERATØNIN Shirt</div><div class="text-xs text-zinc-500">Black / Red Print</div></div>
+                        <div><div class="font-bold">SERATØNIN Shirt</div><div class="text-xs text-zinc-500">Black / Red Print • S–XXL</div></div>
                         <div class="font-mono text-xl font-black">$30</div>
                     </div>
-                    <div class="flex gap-3">
-                        <select id="shirt-size" class="bg-zinc-950 border border-zinc-700 rounded px-3 py-1 text-sm flex-1">
-                            <option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
-                        </select>
-                        <button onclick="addToCartWithSize('SERATØNIN Shirt', 30, 'shirt-size')" class="bg-white text-black text-sm font-black tracking-widest px-6 rounded-2xl">ADD</button>
-                    </div>
+                    <a href="https://seratonintx.bandcamp.com/" target="_blank" class="block text-center bg-white text-black text-sm font-black tracking-widest px-6 py-2.5 rounded-2xl hover:bg-zinc-200 transition">BUY MERCH HERE</a>
                 </div>
             </div>
 
@@ -217,14 +206,9 @@
                 <div class="p-5">
                     <div class="flex justify-between items-baseline mb-3">
                         <div><div class="font-bold">SERATØNIN Poster</div><div class="text-xs text-zinc-500">11x17" - Blue Screaming</div></div>
-                        <div class="font-mono text-xl font-black">$15</div>
+                        <div class="font-mono text-xl font-black">$10</div>
                     </div>
-                    <div class="flex gap-3">
-                        <select id="poster-size" class="bg-zinc-950 border border-zinc-700 rounded px-3 py-1 text-sm flex-1">
-                            <option>Standard</option>
-                        </select>
-                        <button onclick="addToCartWithSize('SERATØNIN Poster', 15, 'poster-size')" class="bg-white text-black text-sm font-black tracking-widest px-6 rounded-2xl">ADD</button>
-                    </div>
+                    <a href="https://seratonintx.bandcamp.com/" target="_blank" class="block text-center bg-white text-black text-sm font-black tracking-widest px-6 py-2.5 rounded-2xl hover:bg-zinc-200 transition">BUY MERCH HERE</a>
                 </div>
             </div>
 
@@ -234,7 +218,7 @@
                 <div class="p-5 text-center"><div class="font-bold text-zinc-400">CDs coming soon</div><div class="text-xs text-zinc-500 mt-1">Digital on Bandcamp now</div></div>
             </div>
         </div>
-        <div class="text-center mt-8 text-xs text-zinc-500 max-w-md mx-auto">All orders fulfilled by the band. Shipping added at checkout.</div>
+        <div class="text-center mt-8 text-xs text-zinc-500 max-w-md mx-auto">All merch sold through our Bandcamp page.</div>
     </section>
 
     <footer class="bg-black border-t border-zinc-800 py-12">
@@ -267,25 +251,6 @@
             </div>
         </div>
     </footer>
-
-    <!-- CART MODAL -->
-    <div id="cart-modal" onclick="if (event.target.id === 'cart-modal') hideCart()" class="hidden fixed inset-0 bg-black/90 z-[100] flex items-end md:items-center justify-center">
-        <div onclick="event.stopImmediatePropagation()" class="bg-zinc-900 w-full md:w-[460px] md:rounded-2xl md:m-4 rounded-t-2xl p-6 border border-zinc-700">
-            <div class="flex justify-between items-center mb-6">
-                <div class="font-black text-xl">YOUR CART</div>
-                <button onclick="hideCart()" class="text-zinc-400 hover:text-white"><i class="fas fa-times text-2xl"></i></button>
-            </div>
-            <div id="cart-items" class="space-y-4 min-h-[120px]"></div>
-            <div class="border-t border-zinc-800 pt-4 mt-4">
-                <div class="flex justify-between text-sm mb-1">
-                    <span>SUBTOTAL</span>
-                    <span id="cart-subtotal" class="font-mono font-black">$0</span>
-                </div>
-                <div class="text-[10px] text-zinc-500 mb-4">Shipping calculated at checkout</div>
-                <button onclick="checkoutWithPayPal()" class="w-full py-4 bg-[#00457C] hover:bg-[#00325a] transition text-white font-black tracking-[1.5px] text-sm rounded-2xl">CHECKOUT WITH PAYPAL</button>
-            </div>
-        </div>
-    </div>
 
     <script>
         const mobileBtn = document.getElementById('mobile-menu-btn'); const mobileMenu = document.getElementById('mobile-menu');
@@ -326,87 +291,6 @@
             });
         }
 
-        let cart = [];
-
-        function addToCartWithSize(name, price, sizeSelectId) {
-            const sizeEl = document.getElementById(sizeSelectId);
-            const size = sizeEl ? sizeEl.value : 'One Size';
-
-            const existing = cart.findIndex(item => item.name === name && item.size === size);
-            if (existing !== -1) {
-                cart[existing].quantity = (cart[existing].quantity || 1) + 1;
-            } else {
-                cart.push({ name, price, size, quantity: 1 });
-            }
-            updateCartCount();
-            showCart();
-        }
-
-        function updateCartCount() {
-            const countEl = document.getElementById('cart-count');
-            if (!countEl) return;
-            const totalItems = cart.reduce((sum, item) => sum + (item.quantity || 1), 0);
-            countEl.textContent = totalItems;
-        }
-
-        function showCart() {
-            const modal = document.getElementById('cart-modal');
-            const container = document.getElementById('cart-items');
-            container.innerHTML = '';
-            let subtotal = 0;
-
-            cart.forEach((item, index) => {
-                const qty = item.quantity || 1;
-                subtotal += item.price * qty;
-                const el = document.createElement('div');
-                el.className = 'flex justify-between items-center bg-zinc-950 px-4 py-3 rounded-2xl';
-                el.innerHTML = `
-                    <div>
-                        <div class="font-medium">${item.name} <span class="text-xs text-zinc-400">(${item.size})</span></div>
-                        <div class="text-xs text-zinc-500">Qty: ${qty}</div>
-                    </div>
-                    <div class="flex items-center gap-x-4">
-                        <div class="font-mono">$${item.price * qty}</div>
-                        <div class="flex gap-x-1">
-                            <button onclick="changeQuantity(${index}, -1)" class="px-2 text-red-400">-</button>
-                            <button onclick="changeQuantity(${index}, 1)" class="px-2 text-green-400">+</button>
-                        </div>
-                        <button onclick="removeFromCart(${index})" class="text-red-500 hover:text-red-400"><i class="fas fa-trash text-xs"></i></button>
-                    </div>
-                `;
-                container.appendChild(el);
-            });
-
-            document.getElementById('cart-subtotal').textContent = '$' + subtotal;
-            modal.classList.remove('hidden'); modal.classList.add('flex');
-        }
-
-        function changeQuantity(index, delta) {
-            cart[index].quantity = (cart[index].quantity || 1) + delta;
-            if (cart[index].quantity < 1) cart[index].quantity = 1;
-            showCart();
-            updateCartCount();
-        }
-
-        function removeFromCart(index) {
-            cart.splice(index, 1);
-            showCart();
-            updateCartCount();
-        }
-
-        function hideCart() {
-            const modal = document.getElementById('cart-modal');
-            modal.classList.remove('flex'); modal.classList.add('hidden');
-        }
-
-        function checkoutWithPayPal() {
-            if (cart.length === 0) return;
-            alert("This would normally redirect to PayPal.");
-            cart = [];
-            updateCartCount();
-            hideCart();
-        }
-
         function initSmoothScroll() {
             document.querySelectorAll('a[href^="#"]').forEach(anchor => {
                 anchor.addEventListener('click', function(e) {
@@ -420,17 +304,9 @@
             });
         }
 
-        document.addEventListener('keydown', function(e) {
-            if (e.key === "Escape") {
-                const modal = document.getElementById('cart-modal');
-                if (!modal.classList.contains('hidden')) hideCart();
-            }
-        });
-
         function init() {
             renderShows();
             initSmoothScroll();
-            updateCartCount();
         }
         window.onload = init;
     </script>
