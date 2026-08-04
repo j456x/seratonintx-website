@@ -30,6 +30,14 @@
         .site-logo { height: 72px; width: auto; filter: brightness(0) invert(1); }
         .hero-logo { filter: brightness(0) invert(1); }
 
+        /* Scrolling photo reel */
+        .reel-wrap { overflow: hidden; }
+        .reel-track { display: flex; width: max-content; animation: reel-scroll 55s linear infinite; }
+        .reel-track:hover { animation-play-state: paused; }
+        .reel-track img { height: 240px; width: auto; border-radius: 12px; border: 1px solid #27272a; margin-right: 14px; }
+        @keyframes reel-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+        @media (max-width: 768px) { .reel-track img { height: 160px; } }
+
         /* Subtle CSS noise/grain texture */
         body::before {
             content: "";
@@ -49,6 +57,9 @@
             }
             .show-row:hover {
                 background-color: transparent;
+            }
+            .reel-track {
+                animation: none;
             }
         }
     </style>
@@ -120,6 +131,22 @@
             <div class="overflow-x-auto rounded-2xl border border-zinc-800 bg-zinc-950">
                 <table class="w-full min-w-[720px]"><thead><tr class="border-b border-zinc-800 text-left text-xs font-bold tracking-widest text-zinc-500"><th class="py-4 px-6">DATE</th><th class="py-4 px-6">VENUE</th><th class="py-4 px-6">CITY</th><th class="py-4 px-6">DETAILS</th><th class="py-4 px-6 text-right">TICKETS</th></tr></thead><tbody id="shows-tbody" class="divide-y divide-zinc-800 text-sm"></tbody></table>
             </div>
+        </div>
+    </section>
+
+    <!-- PHOTO REEL -->
+    <section class="reel-wrap py-12 bg-[#0a0a0a]" aria-label="Live photos of SERATØNIN">
+        <div class="reel-track">
+            <img src="images/reel/reel-1.jpg" alt="SERATØNIN live under red stage lights" loading="lazy" width="640" height="480">
+            <img src="images/reel/reel-2.jpg" alt="Crowd at a SERATØNIN tunnel show" loading="lazy" width="640" height="480">
+            <img src="images/reel/reel-3.jpg" alt="Crowd at Kick Butt Coffee" loading="lazy" width="640" height="480">
+            <img src="images/reel/reel-4.jpg" alt="SERATØNIN playing a DIY tunnel show" loading="lazy" width="640" height="480">
+            <img src="images/reel/reel-5.jpg" alt="SERATØNIN band members at night" loading="lazy" width="640" height="480">
+            <img src="images/reel/reel-1.jpg" alt="" aria-hidden="true" loading="lazy" width="640" height="480">
+            <img src="images/reel/reel-2.jpg" alt="" aria-hidden="true" loading="lazy" width="640" height="480">
+            <img src="images/reel/reel-3.jpg" alt="" aria-hidden="true" loading="lazy" width="640" height="480">
+            <img src="images/reel/reel-4.jpg" alt="" aria-hidden="true" loading="lazy" width="640" height="480">
+            <img src="images/reel/reel-5.jpg" alt="" aria-hidden="true" loading="lazy" width="640" height="480">
         </div>
     </section>
 
