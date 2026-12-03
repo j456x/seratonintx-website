@@ -1,30 +1,65 @@
- SERATØNIN Band Website
+SERATONIN - band website
+https://seratonin.band
 
-Raw. Real. Get Your Dose.
-
-
-Current Features
-- Hero with mosh pit background (photo-1)
-- About section with Unloco support announcement (Sept 17, 2026)
-- Shows table – auto-filters past dates, always shows correct day
-- Music with Spotify + real YouTube embed
-- Merch: Shirts ($30), Posters ($15 using blue screaming photo), “CDs coming soon”
-- EPK page with full bio, endorsement, venues, photos
-- Press page with Death In The Family quote + social proof
-- Fully responsive + mobile menu
-- PayPal-ready cart system
-
-Photo Usage 
-- photo-1.jpg → Hero background
-- photo-2.jpg → Merch 
-- photo-3.jpg → Poster merch slot 
-- photo-5.jpg, photo-7.jpg, photo-8.jpg → EPK page
-- photo-6.jpg → Shirt merch slot
+Static site for SERATONIN, nu-metal out of Austin, TX. Plain HTML,
+Tailwind from the CDN, and a little vanilla JS. No build step.
+Hosted on Netlify, which deploys automatically on every push to main.
 
 
-Tech
-- Tailwind CSS (CDN)
-- Vanilla JS
-- Static HTML only
+PAGES
 
-SERATØNIN © 2026
+index.html   Home: hero, EP player, about, shows, photo reel, videos,
+             news, booking, merch
+epk.html     Electronic press kit: bio, contact, endorsement, venues,
+             music, live videos, photos, logo downloads, stage plot
+press.html   Reviews and media coverage
+
+
+UPDATING THINGS
+
+Shows
+  Edit the `shows` list in the <script> at the bottom of index.html.
+  One line per show:
+
+    { date: "2026-12-12", venue: "The Tunnels", city: "Austin, TX",
+      details: "Nu-Storm", ticketLink: "#" },
+
+  Dates are YYYY-MM-DD. Past shows hide themselves automatically and
+  the list sorts by date, so order doesn't matter. Leave ticketLink as
+  "#" if there's no ticket page and the TICKETS button won't show.
+
+News
+  Three cards in the NEWS & UPDATES section of index.html. Swap the
+  title and text in place.
+
+Merch
+  Cards in the MERCH section of index.html. Everything links out to
+  Bandcamp, which handles checkout.
+
+Reviews
+  Cards in press.html. Copy an existing card to add a new one.
+
+Record stores
+  The logos under the EP player link to the CD listing at each store.
+  Piranha doesn't list it online, so theirs goes to the homepage.
+
+
+FILES
+
+_headers           Netlify security headers. Any new embed (a new
+                   video or music host) has to be added to the
+                   Content-Security-Policy line or it won't load.
+robots.txt
+sitemap.xml
+files/             Stage plot PDF
+images/            Photos, logos, artwork
+images/reel/       Photos for the scrolling reel on the home page
+
+
+LINKS
+
+Bandcamp    https://seratonintx.bandcamp.com
+Spotify     https://open.spotify.com/album/39DzxeKQDVX33gTyhp5BV9
+YouTube     https://www.youtube.com/@seratonin.bandtx
+Instagram   https://instagram.com/seratonin.band
+Booking     serotonin.live@gmail.com

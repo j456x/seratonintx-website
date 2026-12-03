@@ -30,7 +30,6 @@
         .site-logo { height: 72px; width: auto; filter: brightness(0) invert(1); }
         .hero-logo { filter: brightness(0) invert(1); }
 
-        /* Scrolling photo reel */
         .reel-wrap { overflow: hidden; }
         .reel-track { display: flex; width: max-content; animation: reel-scroll 55s linear infinite; }
         .reel-track:hover { animation-play-state: paused; }
@@ -38,7 +37,6 @@
         @keyframes reel-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
         @media (max-width: 768px) { .reel-track img { height: 160px; } }
 
-        /* Subtle CSS noise/grain texture */
         body::before {
             content: "";
             position: fixed;
@@ -65,7 +63,6 @@
     </style>
 </head>
 <body class="bg-[#0a0a0a] text-zinc-200">
-    <!-- NAV -->
     <nav class="bg-zinc-900 border-b border-zinc-800 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-6">
             <div class="flex items-center justify-between h-20">
@@ -104,7 +101,6 @@
         </div>
     </nav>
 
-    <!-- HERO -->
     <div class="hero-bg py-16 md:py-0 md:h-[100dvh] md:min-h-[640px] flex items-center justify-center relative">
         <div class="text-center px-6 max-w-5xl">
             <div class="inline-block mb-4 px-5 py-1 bg-red-950/80 border border-red-900 rounded-full text-red-400 text-xs tracking-[2px] md:tracking-[4px] font-black">TEXAS’ MEANEST NU-METAL BAND</div>
@@ -115,7 +111,6 @@
         </div>
     </div>
 
-    <!-- EP PLAYER -->
     <section id="music" class="max-w-3xl mx-auto px-6 pt-16">
         <div class="mb-4 flex items-center justify-center gap-x-3"><i class="fab fa-spotify text-3xl text-[#1DB954]"></i><span class="font-black tracking-[2px] text-sm">SERATONIN EP</span></div>
         <div class="rounded-2xl overflow-hidden border border-zinc-800 bg-zinc-900"><iframe style="border-radius:12px" src="https://open.spotify.com/embed/album/39DzxeKQDVX33gTyhp5BV9?utm_source=generator" width="100%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div>
@@ -133,7 +128,6 @@
         </div>
     </section>
 
-    <!-- ABOUT -->
     <section id="about" class="max-w-4xl mx-auto px-6 pt-24 pb-16">
         <div class="text-center mb-12"><h2 class="section-header mt-2">ABOUT</h2></div>
         <div class="max-w-2xl mx-auto text-center">
@@ -142,7 +136,6 @@
         </div>
     </section>
 
-    <!-- SHOWS -->
     <section id="shows" class="bg-zinc-900 py-16 border-y border-zinc-800">
         <div class="max-w-5xl mx-auto px-6">
             <div class="flex items-end justify-between mb-10"><div><h2 class="section-header mt-1">SHOWS</h2></div></div>
@@ -152,7 +145,6 @@
         </div>
     </section>
 
-    <!-- PHOTO REEL -->
     <section class="reel-wrap py-12 bg-[#0a0a0a]" aria-label="Live photos of SERATONIN">
         <div class="reel-track">
             <img src="images/reel/reel-1.jpg" alt="SERATONIN band members backstage" loading="lazy" width="869" height="480">
@@ -168,7 +160,6 @@
         </div>
     </section>
 
-    <!-- VIDEOS -->
     <section id="videos" class="max-w-6xl mx-auto px-6 py-20">
         <div class="text-center mb-12"><h2 class="section-header mt-1">VIDEOS</h2></div>
         <div class="grid md:grid-cols-2 gap-8">
@@ -181,7 +172,6 @@
         </div>
     </section>
 
-    <!-- NEWS / UPDATES -->
     <section id="news" class="bg-zinc-900 py-16 border-y border-zinc-800">
         <div class="max-w-5xl mx-auto px-6">
             <div class="flex items-end justify-between mb-8">
@@ -209,7 +199,6 @@
         </div>
     </section>
 
-    <!-- BOOK -->
     <section id="book" class="bg-zinc-900 py-16 border-y border-zinc-800">
         <div class="max-w-2xl mx-auto px-6 text-center"><h2 class="section-header mt-2 mb-3">BOOK THE BAND</h2><p class="text-xl text-zinc-300 max-w-md mx-auto">For show bookings, press inquiries, and collaborations, reach out directly via email or Instagram.</p>
             <div class="mt-10 flex flex-col items-center gap-y-4">
@@ -220,11 +209,9 @@
         </div>
     </section>
 
-    <!-- MERCH -->
     <section id="merch" class="max-w-6xl mx-auto px-6 py-20">
         <div class="text-center mb-10"><h2 class="section-header mt-1">MERCH</h2><p class="text-zinc-400 mt-3 max-w-xl mx-auto">We hand-make our shirts in the garage, and design all our own merch. Your support ensures fans everywhere can continue to get their dose of SERATONIN.</p></div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto">
-            <!-- Shirt -->
             <div class="merch-card bg-zinc-900 border border-zinc-800 rounded-2xl overflow-hidden">
                 <div class="aspect-square bg-zinc-950"><img src="images/photo-6.jpg" alt="SERATONIN black t-shirt with red logo print" width="400" height="400" loading="lazy" class="object-cover w-full h-full"></div>
                 <div class="p-5">
@@ -236,7 +223,6 @@
                 </div>
             </div>
 
-            <!-- CD -->
             <div class="merch-card bg-zinc-900 border border-zinc-800 rounded-2xl overflow-hidden">
                 <div class="aspect-square bg-zinc-950"><img src="images/ep-cd.png" alt="SERATONIN Self-Titled EP physical CD in jewel case" width="400" height="300" loading="lazy" class="object-cover w-full h-full"></div>
                 <div class="p-5">
@@ -276,7 +262,6 @@
         mobileBtn.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); const icon = mobileBtn.querySelector('i'); icon.classList.toggle('fa-bars'); icon.classList.toggle('fa-times'); });
         document.querySelectorAll('#mobile-menu a').forEach(link => { link.addEventListener('click', () => { mobileMenu.classList.add('hidden'); const icon = mobileBtn.querySelector('i'); icon.classList.add('fa-bars'); icon.classList.remove('fa-times'); }); });
 
-        // CORRECTED SHOW DATES + TICKET LINKS
         const shows = [
             { date: "2026-06-26", venue: "Brash Brewing", city: "Houston, TX", details: "The Lucha Project", ticketLink: "#" },
             { date: "2026-07-03", venue: "ATX Tunnels", city: "Austin, TX", details: "DIY All Ages", ticketLink: "#" },
