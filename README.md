@@ -9,7 +9,7 @@ Hosted on Netlify, which deploys automatically on every push to main.
 PAGES
 
 index.html   Home: hero, EP player, about, shows, photo reel, videos,
-             news, booking, merch
+             press teasers, booking, merch
 epk.html     Electronic press kit: bio, contact, endorsement, venues,
              music, live videos, photos, logo downloads, stage plot
 press.html   Reviews and media coverage
@@ -28,9 +28,9 @@ Shows
   the list sorts by date, so order doesn't matter. Leave ticketLink as
   "#" if there's no ticket page and the TICKETS button won't show.
 
-News
-  Three cards in the NEWS & UPDATES section of index.html. Swap the
-  title and text in place.
+Press teasers
+  Three cards in the PRESS section of index.html, newest first.
+  Each card is one link. The full write-ups live in press.html.
 
 Merch
   Cards in the MERCH section of index.html. Everything links out to
