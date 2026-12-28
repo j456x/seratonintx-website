@@ -31,6 +31,8 @@ Shows
 Press teasers
   Three cards in the PRESS section of index.html, newest first.
   Each card is one link. The full write-ups live in press.html.
+  When a new piece of press comes in, drop the oldest card from this
+  row and put the new piece in its place. press.html keeps every piece.
 
 Merch
   Cards in the MERCH section of index.html. Everything links out to
